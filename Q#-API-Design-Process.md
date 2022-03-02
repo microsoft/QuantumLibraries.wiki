@@ -40,12 +40,10 @@ This document does not include and does not address:
 ### Labeling and scheduling
 Issues and proposals that fall under the scope for this process should be tagged with the [Status-NeedsApiReview label](https://github.com/microsoft/QuantumLibraries/labels/Status-NeedsAPIReview). Once tagged, proposals should be added to the [API Review Scheduling project](https://github.com/microsoft/QuantumLibraries/projects/1) under the "Not yet ready for review" column or "Ready to be reviewed" column, depending on whether more work is needed before the proposal can be reviewed.
 
-### API Review Meeting
-Early in each monthly release cycle, the libraries team will convene a 90-minute meeting. The agenda for this meeting will be drawn from cards under the "Ready to be reviewed" column of the [API Review Scheduling project](https://github.com/microsoft/QuantumLibraries/projects/1).
+### Async API Review Meeting
+Before new releases, the libraries team will create a pull request with issues drawn from the cards under the "Ready to be reviewed" column of the [API Review Scheduling project](https://github.com/microsoft/QuantumLibraries/projects/1).
 
-API designs for major refactoring of existing libraries, for major new library features, or for new libraries will be reviewed for adherence to design principles, and notes will be recorded on the result of this review and discussion. Based on the results of this discussion, action items will be recorded as well as any consensus reached on whether and how to move forward with each proposal. Cards for each proposal will be moved to "Reviewed: needs further revision," "Reviewed: needs further discussion," "Reviewed: rejected," or "Reviewed: approved" based on this consensus.
-
-As time allows, these meetings will also consider future and early-stage proposals for new libraries, features, and refactorings.
+API designs for major refactoring of existing libraries, for major new library features, or for new libraries will be reviewed for adherence to design principles, and notes will be recorded on the result of this review and discussion as comments or edits to the PR. Based on the results of this discussion, action items will be recorded as well as any consensus reached on whether and how to move forward with each proposal. Cards for each proposal will be moved to "Reviewed: needs further revision," "Reviewed: needs further discussion," "Reviewed: rejected," or "Reviewed: approved" based on this consensus.
 
 ### Broad Feedback Period
-Notes from each meeting will be published as to reflect consensus thinking. The pull request for each new meeting summary will be used to collect discussions and feedback from internal and external members of the quantum development community.
+The API review pull request will be used to collect discussions and feedback from internal and external members of the quantum development community.
